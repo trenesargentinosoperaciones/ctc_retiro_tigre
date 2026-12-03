@@ -150,7 +150,7 @@ transform: rotate(-270deg);
     .status-container-nuz { position: absolute; top: 920px; left: 11950px; background-color: #0056b3; padding: 12px 18px; border-radius: 4px; border: 2px solid white; display: flex; flex-direction: column; gap: 12px; z-index: 100; box-shadow: 5px 5px 15px rgba(0,0,0,0.7); font-size: 15px; }
     .status-container-oli { position: absolute; top: 920px; left: 13460px; background-color: #0056b3; padding: 12px 18px; border-radius: 4px; border: 2px solid white; display: flex; flex-direction: column; gap: 12px; z-index: 100; box-shadow: 5px 5px 15px rgba(0,0,0,0.7); font-size: 15px; }
     .status-container-isi { position: absolute; top: 920px; left: 15050px; background-color: #0056b3; padding: 12px 18px; border-radius: 4px; border: 2px solid white; display: flex; flex-direction: column; gap: 12px; z-index: 100; box-shadow: 5px 5px 15px rgba(0,0,0,0.7); font-size: 15px; }
-   .status-container-vic { position: absolute; top: 645px; left: 16775px; background-color: #0056b3; padding: 12px 18px; border-radius: 4px; border: 2px solid white; display: flex; flex-direction: column; gap: 12px; z-index: 100; box-shadow: 5px 5px 15px rgba(0,0,0,0.7); font-size: 15px; }
+   .status-container-vic { position: absolute; top: 515px; left: 16775px; background-color: #0056b3; padding: 12px 18px; border-radius: 4px; border: 2px solid white; display: flex; flex-direction: column; gap: 12px; z-index: 100; box-shadow: 5px 5px 15px rgba(0,0,0,0.7); font-size: 15px; }
   .status-container-fer { position: absolute; top: 920px; left: 18950px; background-color: #0056b3; padding: 12px 18px; border-radius: 4px; border: 2px solid white; display: flex; flex-direction: column; gap: 12px; z-index: 100; box-shadow: 5px 5px 15px rgba(0,0,0,0.7); font-size: 15px; }
 .status-container-tig { position: absolute; top: 920px; left: 20280px; background-color: #0056b3; padding: 12px 18px; border-radius: 4px; border: 2px solid white; display: flex; flex-direction: column; gap: 12px; z-index: 100; box-shadow: 5px 5px 15px rgba(0,0,0,0.7); font-size: 15px; }
 
@@ -172,7 +172,7 @@ transform: rotate(-270deg);
     .cd-via-panelEM { position: absolute; top: 865px; left: 9510px; background-color: #7D5BA6; border: 2px solid #777; width: 140px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelB { position: absolute; top: 1055px; left: 11230px; background-color: #7D5BA6; border: 2px solid #777; width: 140px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelN { position: absolute; top: 1055px; left: 12295px; background-color: #41B883; border: 1px solid #777; width: 140px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
-     .cd-via-panelR { position: absolute; top: 1077px; left: 12875px; background-color: #41B883; border: 1px solid #777; width: 120px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
+     .cd-via-panelR { position: absolute; top: 1077px; left: 12890px; background-color: #41B883; border: 1px solid #777; width: 110px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelVL { position: absolute; top: 1077px; left: 13320px; background-color: #4682B4; border: 1px solid #777; width: 120px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelO { position: absolute; top: 1055px; left: 14040px; background-color: #4682B4; border: 1px solid #777; width: 140px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelLL { position: absolute; top: 1077px; left: 14550px; background-color: #4682B4; border: 1px solid #777; width: 120px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
@@ -216,16 +216,26 @@ transform: rotate(-270deg);
     .label-enc { font-size: 9px; color: #00BFFF; font-weight: bold; margin-bottom: 2px; }
     .label-plataforma { position: absolute; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 12px; letter-spacing: 1px; pointer-events: none; z-index: 15; }
 
-    /* --- PASOS A NIVEL SIEMENS EN L --- */
-    .pan-rect { position: absolute; width: 20px; height: 400px; background-color: #444; z-index: 5; }
+    /* PASO A NIVEL: DETRAS DE LAS VIAS (z-index: 5 < .via z-index: 30) Y EN AMARILLO */
+    .pan-simbolo {
+        position: absolute;
+        width: 84px;
+        height: 410px;
+        z-index: 5;
+        pointer-events: none;
+    }
+    .pan-simbolo svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
     .pan-etiqueta { position: absolute; background-color: black; color: white; border: 1px solid white; padding: 2px 6px; font-size: 11px; transform: rotate(-90deg); transform-origin: left bottom; z-index: 25; }
     .ind-pan-container { position: absolute; width: 30px; height: 30px; z-index: 30; cursor: pointer; }
     .ind-alto { position: absolute; left: 0; bottom: 10px; width: 10px; height: 25px; background-color: #331100; border: 1px solid #000; }
-    .ind-alto.active { background-color: #FF0000; box-shadow: 0 0 10px #FF0; }
     .ind-bajo { position: absolute; left: 0; bottom: 0; width: 30px; height: 10px; background-color: #330000; border: 1px solid #000; }
-    .ind-bajo.active { background-color: #FFFF00; box-shadow: 0 0 10px #F00; }
     .pan-amarillo-on { background-color: #FF0000 !important; box-shadow: 0 0 15px #FF0000 !important; border-color: #FF0000 !important; }
     .pan-rojo-on { background-color: #FFFF00 !important; box-shadow: 0 0 15px #FFFF00 !important; border-color: #FFFF00 !important; }
+
     .indicacion { background: #b50b6e; border: 2px solid white; color: white; padding: 2px 10px; font-weight: bold; position: absolute; font-size: 13px; z-index: 20; letter-spacing: 1px;box-shadow: 4px 4px 0px #000; }
 
 /* EL PARAGOLPE DIBUJADO (FLECHA ROJA + BARRA) */
@@ -408,7 +418,7 @@ transform: rotate(-270deg);
 
 .status-box-vic {
     position: absolute;
-    top: 575px; /* Ajustalo ligeramente para que quede justo arriba del azul */
+    top: 435px; /* Ajustalo ligeramente para que quede justo arriba del azul */
     left: 16775px; 
     width: 260px; /* El mismo ancho que tu panel azul o ajustado */
     background-color: #FFD700; /* Amarillo Ferroviario */
@@ -767,6 +777,61 @@ z-index: 9999 !important;
         box-shadow: 0 0 8px rgba(255,255,0,0.6);
         z-index: 60;
     }
+
+.simbolo-cruce {
+    position: absolute;
+    z-index: 65;
+    cursor: pointer;
+    user-select: none;
+}
+.simbolo-cruce svg {
+    display: block;
+    overflow: visible;
+}
+.simbolo-cruce .trazo-cruce {
+    stroke: #ffffff;
+    stroke-width: 3.5;
+    stroke-linecap: square;
+    stroke-linejoin: miter;
+    fill: none;
+    transition: stroke 0.2s, filter 0.2s;
+}
+.simbolo-cruce.etiqueta-peatonal .etiqueta-cruce {
+    fill: #00ffff;
+}
+.etiqueta-cruce {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    fill: #ffff00;
+    text-anchor: middle;
+}
+/* Colores coherentes con tus estados de vía y falla */
+.simbolo-cruce.falla .trazo-cruce,
+.simbolo-cruce.ocupado .trazo-cruce {
+    stroke: #ff0000;
+    filter: drop-shadow(0 0 6px #ff0000);
+}
+.simbolo-cruce.libreconI .trazo-cruce {
+    stroke: #00ff00;
+}
+.simbolo-cruce.libresinI .trazo-cruce {
+    stroke: #ffff00;
+}
+.simbolo-cruce.maniobra .trazo-cruce {
+    stroke: #00a2e8;
+}
+.simbolo-cruce.libredeslizamiento .trazo-cruce {
+    stroke: #a349a4;
+}
+.simbolo-cruce.zonasinseñalizar .trazo-cruce {
+    stroke: #0000ff;
+}
+.simbolo-cruce.via-fantasma .trazo-cruce {
+    stroke: #7f7f7f;
+}
+
+
 
 </style>
 </head>
@@ -1981,15 +2046,17 @@ z-index: 9999 !important;
 <div class="cd-via-panelR"><div><div id="led-RF_R" class="led-10mm"></div>R.F</div><div><div id="led-RU_R" class="led-10mm"></div>R.U</div></div>
 
 <div class="estacion" style="top: 1128px; left: 12305px;">NUÑEZ</div>
-<div class="estacion" style="top: 1128px; left: 12845px;">RIVADAVIA</div>
+<div class="estacion" style="top: 1128px; left: 12850px;">RIVADAVIA</div>
 
-<div class="anden" style="top: 1185px; left: 12300px; width: 130px;"></div><div class="anden" style="top: 1390px; left: 12300px; width: 130px;"></div>
-    <div class="anden" style="top: 1185px; left: 12880px; width: 120px;"></div><div class="anden" style="top: 1390px; left: 12880px; width: 120px;"></div>
+<div class="anden" style="top: 1185px; left: 12300px; width: 130px;"></div>
+<div class="anden" style="top: 1390px; left: 12300px; width: 130px;"></div>
+<div class="anden" style="top: 1185px; left: 12890px; width: 120px;"></div>
+<div class="anden" style="top: 1390px; left: 12890px; width: 120px;"></div>
 
     <div class="label-plataforma" style="top: 1185px; left: 12280px; width: 170px; height: 35px;">PLATAFORMA 1</div>
-    <div class="label-plataforma" style="top: 1185px; left: 12855px; width: 170px; height: 35px;">PLATAFORMA 1</div>
+    <div class="label-plataforma" style="top: 1185px; left: 12865px; width: 170px; height: 35px;">PLATAFORMA 1</div>
     <div class="label-plataforma" style="top: 1390px; left: 12280px; width: 170px; height: 35px;">PLATAFORMA 2</div>
-    <div class="label-plataforma" style="top: 1390px; left: 12855px; width: 170px; height: 35px;">PLATAFORMA 2</div>
+    <div class="label-plataforma" style="top: 1390px; left: 12865px; width: 170px; height: 35px;">PLATAFORMA 2</div>
 
 <div id="c115" class="via v-arriba" data-nombre="CDV115"  style="top: 1250px; left: 11950px; width: 95px;"></div>
 <div id="w11plus" class="via v-arriba" data-nombre=""  style="top: 1250px; left: 12050px; width: 132px;"></div>
@@ -2077,14 +2144,15 @@ z-index: 9999 !important;
 <div style="position: absolute; top: 1380px; left: 12605px; text-align: center;"><div id="ESZN" class="led-enclav enclav-senal"></div></div>
 
 
-  <div class="pan-etiqueta" style="top: 1130px; left: 12770px;">RAMALLO</div><div class="pan-rect" style="top: 1050px; left: 12750px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 12750px;"><div id="B_RAM_A" class="ind-alto"></div><div id="B_RAM_B" class="ind-bajo"></div></div>
 
-    <div class="pan-etiqueta" style="top: 1130px; left: 13035px;">ZUFRIATEGUI</div><div class="pan-rect" style="top: 1050px; left: 13015px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 13015px;"><div id="B_ZUF_A" class="ind-alto"></div><div id="B_ZUF_B" class="ind-bajo"></div></div>
-    
-    <div class="pan-etiqueta" style="top: 1130px; left: 13180px;">LAPRIDA</div><div class="pan-rect" style="top: 1050px; left: 13160px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 13160px;"><div id="B_LAP_A" class="ind-alto"></div><div id="B_LAP_B" class="ind-bajo"></div></div>
+
+
+
+
+
+
+
+  
 
 <div class="linea-limite linea-v" style="top: 1220px; left: 13830px; height: 85px;"></div>
 <div class="linea-limite linea-h" style="top: 1305px; left: 13770px; width: 60px;"></div>
@@ -2222,32 +2290,59 @@ z-index: 9999 !important;
     <div class="nombre-cambio" style="top: 1227px; left: 14325px;">w25</div>
     <div class="nombre-cambio" style="top: 1370px; left: 14243px;">w24</div>
 
-<div class="pan-etiqueta" style="top: 1130px; left: 13570px;">ROCA</div><div class="pan-rect" style="top: 1050px; left: 13550px;"></div>
-<div class="ind-pan-container" style="top: 1460px; left: 13550px;"><div id="B_ROC_A" class="ind-alto"></div><div id="B_ROC_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 13575px;">PAN_ROCA</div>
+<div id="pan_simbolo_ROC" class="pan-simbolo" style="top: 1038px; left: 13525px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 13550px;">
+<div id="B_ROC_A" class="ind-alto"></div>
+<div id="B_ROC_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1130px; left: 13630px;">S.MARTIN</div><div class="pan-rect" style="top: 1050px; left: 13610px;"></div>
-<div class="ind-pan-container" style="top: 1460px; left: 13610px;"><div id="B_SMA_A" class="ind-alto"></div><div id="B_SMA_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 13630px;">PAN_S.MARTIN</div>
+<div id="pan_simbolo_SMA" class="pan-simbolo" style="top: 1038px; left: 13580px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 13605px;">
+<div id="B_SMA_A" class="ind-alto"></div>
+<div id="B_SMA_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1130px; left: 13700px;">H.YRIGOYEN</div><div class="pan-rect" style="top: 1050px; left: 13680px;"></div>
-<div class="ind-pan-container" style="top: 1460px; left: 13680px;"><div id="B_HYR_A" class="ind-alto"></div><div id="B_HYR_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 13700px;">PAN_H.YRIGOYEN</div>
+<div id="pan_simbolo_HYR" class="pan-simbolo" style="top: 1038px; left: 13650px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 13680px;">
+<div id="B_HYR_A" class="ind-alto"></div>
+<div id="B_HYR_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1130px; left: 13760px;">MALAVER</div><div class="pan-rect" style="top: 1050px; left: 13740px;"></div>
-<div class="ind-pan-container" style="top: 1460px; left: 13740px;"><div id="B_MAL_A" class="ind-alto"></div><div id="B_MAL_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 13760px;">PAN_MALAVER</div>
+<div id="pan_simbolo_MAL" class="pan-simbolo" style="top: 1038px; left: 13710px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 13735px;">
+<div id="B_MAL_A" class="ind-alto"></div>
+<div id="B_MAL_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1130px; left: 13810px;">VILLATE</div><div class="pan-rect" style="top: 1050px; left: 13790px;"></div>
-<div class="ind-pan-container" style="top: 1460px; left: 13790px;"><div id="B_VIL_A" class="ind-alto"></div><div id="B_VIL_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 13815px;">PAN_VILLATE</div>
+<div id="pan_simbolo_VIL" class="pan-simbolo" style="top: 1038px; left: 13765px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 13790px;">
+<div id="B_VIL_A" class="ind-alto"></div>
+<div id="B_VIL_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1130px; left: 14020px;">CORRIENTES</div><div class="pan-rect" style="top: 1050px; left: 14000px;"></div>
-<div class="ind-pan-container" style="top: 1460px; left: 14000px;"><div id="B_COR_A" class="ind-alto"></div><div id="B_COR_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 14025px;">PAN_CORRIENTES</div>
+<div id="pan_simbolo_COR" class="pan-simbolo" style="top: 1038px; left: 13975px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 14000px;">
+<div id="B_COR_A" class="ind-alto"></div>
+<div id="B_COR_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1130px; left: 14490px;">ROMA</div><div class="pan-rect" style="top: 1050px; left: 14470px;"></div>
-<div class="ind-pan-container" style="top: 1460px; left: 14470px;"><div id="B_ROM_A" class="ind-alto"></div><div id="B_ROM_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 14495px;">PAN_ROMA</div>
+<div id="pan_simbolo_ROM" class="pan-simbolo" style="top: 1038px; left: 14445px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 14470px;">
+<div id="B_ROM_A" class="ind-alto"></div>
+<div id="B_ROM_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1130px; left: 14710px;">D.VELEZ</div><div class="pan-rect" style="top: 1050px; left: 14690px;"></div>
-<div class="ind-pan-container" style="top: 1460px; left: 14690px;"><div id="B_DVE_A" class="ind-alto"></div><div id="B_DVE_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 14715px;">PAN_D.VELEZ</div>
+<div id="pan_simbolo_DVE" class="pan-simbolo" style="top: 1038px; left: 14665px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 14690px;">
+<div id="B_DVE_A" class="ind-alto"></div>
+<div id="B_DVE_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1130px; left: 14870px;">PACHECO</div><div class="pan-rect" style="top: 1050px; left: 14850px;"></div>
-<div class="ind-pan-container" style="top: 1460px; left: 14850px;"><div id="B_PAC_A" class="ind-alto"></div><div id="B_PAC_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 14875px;">PAN_PACHECO</div>
+<div id="pan_simbolo_PAC" class="pan-simbolo" style="top: 1038px; left: 14825px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 14850px;">
+<div id="B_PAC_A" class="ind-alto"></div>
+<div id="B_PAC_B" class="ind-bajo"></div></div>
 
 <div class="linea-limite linea-v" style="top: 1220px; left: 15750px; height: 85px;"></div>
 <div class="linea-limite linea-h" style="top: 1305px; left: 15660px; width: 90px;"></div>
@@ -2756,41 +2851,131 @@ z-index: 9999 !important;
    <div class="paragolpe-diseno" style="top: 1145px; left: 17080px; transform: rotate(180deg);"><div class="union"></div></div>
    <div class="paragolpe-diseno" style="top: 1145px; left: 17700px; transform: rotate(180deg);"><div class="union"></div></div>
 
-<div class="pan-etiqueta" style="top: 1105px; left: 15050px;">ALVEAR(M)</div><div class="pan-rect" style="top: 1050px; left: 15030px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 15030px;"><div id="B_AVE_A" class="ind-alto active"></div><div id="B_AVE_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 15055px;">ALVEAR(M)</div>
+<div id="pan_simbolo_AVE" class="pan-simbolo" style="top: 1038px; left: 15005px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 15030px;">
+<div id="B_AVE_A" class="ind-alto active">
+</div><div id="B_AVE_B" class="ind-bajo"></div></div>
 
-    <div class="pan-etiqueta" style="top: 1130px; left: 15185px;">SARMIENTO</div><div class="pan-rect" style="top: 1050px; left: 15165px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 15165px;"><div id="B_SAR_A" class="ind-alto active"></div><div id="B_SAR_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 15185px;">SARMIENTO</div>
+<div id="pan_simbolo_SAR" class="pan-simbolo" style="top: 1038px; left: 15140px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 15165px;">
+<div id="B_SAR_A" class="ind-alto active"></div>
+<div id="B_SAR_B" class="ind-bajo"></div></div>
 
-    <div class="pan-etiqueta" style="top: 1105px; left: 15520px;">PERU</div><div class="pan-rect" style="top: 1050px; left: 15500px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 15500px;"><div id="B_PER_A" class="ind-alto active"></div><div id="B_PER_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1105px; left: 15525px;">PERU</div>
+<div id="pan_simbolo_PER" class="pan-simbolo" style="top: 1038px; left: 15475px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 15500px;">
+<div id="B_PER_A" class="ind-alto active"></div>
+<div id="B_PER_B" class="ind-bajo"></div></div>
 
-    <div class="pan-etiqueta" style="top: 1105px; left: 15920px;">ALEM</div><div class="pan-rect" style="top: 1050px; left: 15900px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 15900px;"><div id="B_ALE_A" class="ind-alto active"></div><div id="B_ALE_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1105px; left: 15925px;">ALEM</div>
+<div id="pan_simbolo_ALE" class="pan-simbolo" style="top: 1038px; left: 15875px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 15900px;">
+<div id="B_ALE_A" class="ind-alto active"></div>
+<div id="B_ALE_B" class="ind-bajo"></div></div>
 
-    <div class="pan-etiqueta" style="top: 1105px; left: 16100px;">BELGRANO</div><div class="pan-rect" style="top: 1050px; left: 16080px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 16080px;"><div id="B_BEL_A" class="ind-alto active"></div><div id="B_BEL_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1115px; left: 16105px;">BELGRANO</div>
+<div id="pan_simbolo_BEL" class="pan-simbolo" style="top: 1038px; left: 16055px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 16080px;">
+<div id="B_BEL_A" class="ind-alto active">
+</div><div id="B_BEL_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1105px; left: 16760px;">AYACUCHO</div><div class="pan-rect" style="top: 1050px; left: 16740px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 16740px;"><div id="B_AYA_A" class="ind-alto active"></div><div id="B_AYA_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1105px; left: 18610px;">G.SPANO</div><div class="pan-rect" style="top: 1050px; left: 18590px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 18590px;"><div id="B_GSP_A" class="ind-alto active"></div><div id="B_GSP_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 12685px;">PP_PAROISSIEN</div>
+<div id="pan_simbolo_IEN" class="pan-simbolo" style="top: 1038px; left: 12635px;"></div>
 
-<div class="pan-etiqueta" style="top: 1105px; left: 19120px;">MAIPU</div><div class="pan-rect" style="top: 1050px; left: 19100px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 19100px;"><div id="B_MAI_A" class="ind-alto active"></div><div id="B_MAI_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1110px; left: 12885px;">PP_DEHEZA</div>
+<div id="pan_simbolo_EZA" class="pan-simbolo" style="top: 1038px; left: 12835px;"></div>
 
-<div class="pan-etiqueta" style="top: 1105px; left: 19450px;">9DEJULIO</div><div class="pan-rect" style="top: 1050px; left: 19430px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 19430px;"><div id="B_9DJ_A" class="ind-alto active"></div><div id="B_9DJ_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1105px; left: 19695px;">ALVEAR</div><div class="pan-rect" style="top: 1050px; left: 19675px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 19675px;"><div id="B_AAR_A" class="ind-alto active"></div><div id="B_AAR_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1105px; left: 19765px;">RIVADAVIA</div><div class="pan-rect" style="top: 1050px; left: 19745px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 19745px;"><div id="B_RIV_A" class="ind-alto active"></div><div id="B_RIV_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 12765px;">PAN_RAMALLO</div>
+<div id="pan_simbolo_RAM" class="pan-simbolo" style="top: 1038px; left: 12715px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 12745px;">
+<div id="B_RAM_A" class="ind-alto active"></div>
+<div id="B_RAM_B" class="ind-bajo"></div></div>
 
-<div class="pan-etiqueta" style="top: 1105px; left: 20130px;">MARABOTTO</div><div class="pan-rect" style="top: 1050px; left: 20110px;"></div>
-    <div class="ind-pan-container" style="top: 1460px; left: 20110px;"><div id="B_MAR_A" class="ind-alto active"></div><div id="B_MAR_B" class="ind-bajo"></div></div>
+<div class="pan-etiqueta" style="top: 1165px; left: 13035px;">PAN_ZUFRIATEGUI</div>
+<div id="pan_simbolo_ZUF" class="pan-simbolo" style="top: 1038px; left: 12985px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 13015px;">
+<div id="B_ZUF_A" class="ind-alto active"></div>
+<div id="B_ZUF_B" class="ind-bajo"></div></div>
+    
+<div class="pan-etiqueta" style="top: 1165px; left: 13180px;">PAN_LAPRIDA</div>
+<div id="pan_simbolo_LAP" class="pan-simbolo" style="top: 1038px; left: 13130px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 13160px;">
+<div id="B_LAP_A" class="ind-alto active"></div>
+<div id="B_LAP_B" class="ind-bajo"></div></div>
+
+
+
+
+
+
+<div class="pan-etiqueta"  style="top: 1165px; left: 16760px;">PAN_AYACUCHO</div>
+<div id="pan_simbolo_AYA" class="pan-simbolo" style="top: 1038px; left: 16710px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 16740px;">
+<div id="B_AYA_A" class="ind-alto active"></div><div id="B_AYA_B" class="ind-bajo"></div></div>
+
+
+<div class="pan-etiqueta" style="top: 1165px; left: 18610px;">PAN_G.SPANO</div>
+<div id="pan_simbolo_GSP" class="pan-simbolo" style="top: 1038px; left: 18560px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 18590px;"><div id="B_GSP_A" class="ind-alto active"></div><div id="B_GSP_B" class="ind-bajo"></div></div>
+
+<!-- PASOS PEATONALES: SIMBOLO AMARILLO DETRAS DE LAS VIAS -->
+   <!-- PASO PEATONAL SARANDI -->
+<div class="pan-etiqueta" style="top: 1165px; left: 16588px;">PP_SARANDI</div>
+<div id="pan_simbolo_SAR" class="pan-simbolo" style="top: 1038px; left: 16538px;"></div>
+</div>
+<!-- PASO PEATONAL ROCA -->
+<div class="pan-etiqueta" style="top: 1165px; left: 16798px;">PP_P.ROCA</div>
+<div id="pan_simbolo_RCA" class="pan-simbolo" style="top: 1038px; left: 16748px;"></div>
+</div>
+<!-- PASO PEATONAL URUGUAY -->
+<div class="pan-etiqueta" style="top: 1165px; left: 16918px;">PP_URUGUAY</div>
+<div id="pan_simbolo_URU" class="pan-simbolo" style="top: 1038px; left: 16868px;"></div>
+</div>
+<!-- PASO PEATONAL ENTRE RIOS -->
+<div class="pan-etiqueta" style="top: 615px; left: 18818px;">PP_ENTRE_RIOS</div>
+<div id="pan_simbolo_ERS" class="pan-simbolo" style="top: 505px; left: 18768px;"></div>
+</div>
+<!-- PASO PEATONAL GARIBALDI -->
+<div class="pan-etiqueta" style="top: 1165px; left: 18660px;">PP_GARIBALDI</div>
+<div id="pan_simbolo_LDI" class="pan-simbolo" style="top: 1038px; left: 18610px;"></div>
+</div>
+
+
+
+<div class="pan-etiqueta" style="top: 1165px; left: 19125px;">MAIPU</div>
+<div id="pan_simbolo_MAI" class="pan-simbolo" style="top: 1038px; left: 19075px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 19100px;">
+<div id="B_MAI_A" class="ind-alto active"></div>
+<div id="B_MAI_B" class="ind-bajo"></div></div>
+
+<div class="pan-etiqueta" style="top: 1105px; left: 19455px;">9DEJULIO</div>
+<div id="pan_simbolo_9DJ" class="pan-simbolo" style="top: 1038px; left: 19405px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 19430px;">
+<div id="B_9DJ_A" class="ind-alto active"></div>
+<div id="B_9DJ_B" class="ind-bajo"></div></div>
+
+<div class="pan-etiqueta" style="top: 1165px; left: 19700px;">ALVEAR</div>
+<div id="pan_simbolo_AAR" class="pan-simbolo" style="top: 1038px; left: 19650px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 19675px;">
+<div id="B_AAR_A" class="ind-alto active"></div>
+<div id="B_AAR_B" class="ind-bajo"></div></div>
+
+<div class="pan-etiqueta" style="top: 1165px; left: 19770px;">RIVADAVIA</div>
+<div id="pan_simbolo_RIV" class="pan-simbolo" style="top: 1038px; left: 19720px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 19745px;">
+<div id="B_RIV_A" class="ind-alto active"></div>
+<div id="B_RIV_B" class="ind-bajo"></div></div>
+
+<div class="pan-etiqueta" style="top: 1165px; left: 20135px;">MARABOTTO</div>
+<div id="pan_simbolo_MAR" class="pan-simbolo" style="top: 1038px; left: 20085px;"></div>
+<div class="ind-pan-container" style="top: 1460px; left: 20110px;">
+<div id="B_MAR_A" class="ind-alto active"></div>
+<div id="B_MAR_B" class="ind-bajo"></div></div>
 
 <div id="sA-MAR_base" class="senal-unificada f-rojo" style="top: 1195px; left: 15070px;"><div class="s-nombre-real">A-MAR</div><div class="s-grafico-real"><div class="t-girada">T</div><div class="circulo-led"></div></div></div>
     <div id="s153_base" class="senal-unificada f-rojo" style="top: 1195px; left: 15215px;"><div class="s-nombre-real">153</div><div class="s-grafico-real"><div class="t-girada">T</div><div class="circulo-led"></div></div></div>
@@ -4947,35 +5132,156 @@ function procesarDatosTrafico(datosTrafico, sufijoPanel) {
 
 // MATRIZ GLOBAL DE PASOS A NIVEL DE TODO EL CORREDOR
 var panesGeneral = {
-    "RAMALLO":     { pos: 0, av: 1, idAlto: 'B_RAM_A', idBajo: 'B_RAM_B' },
-    "ZUFRIATEGUI": { pos: 0, av: 1, idAlto: 'B_ZUF_A', idBajo: 'B_ZUF_B' },
-    "LAPRIDA":     { pos: 0, av: 1, idAlto: 'B_LAP_A', idBajo: 'B_LAP_B' },
-    "ROCA":        { pos: 0, av: 1, idAlto: 'B_ROC_A', idBajo: 'B_ROC_B' },
-    "SAN MARTIN":  { pos: 0, av: 1, idAlto: 'B_SMA_A', idBajo: 'B_SMA_B' },
-    "H.YRIGOYEN":  { pos: 0, av: 1, idAlto: 'B_HYR_A', idBajo: 'B_HYR_B' },
-    "MALAVER":     { pos: 0, av: 1, idAlto: 'B_MAL_A', idBajo: 'B_MAL_B' },
-    "VILLATE":     { pos: 0, av: 1, idAlto: 'B_VIL_A', idBajo: 'B_VIL_B' },
-    "CORRIENTES":  { pos: 0, av: 1, idAlto: 'B_COR_A', idBajo: 'B_COR_B' },
-    "ROMA":        { pos: 0, av: 1, idAlto: 'B_ROM_A', idBajo: 'B_ROM_B' },
-    "DIAZ VELEZ":  { pos: 0, av: 1, idAlto: 'B_DVE_A', idBajo: 'B_DVE_B' },
-    "PACHECO":     { pos: 0, av: 1, idAlto: 'B_PAC_A', idBajo: 'B_PAC_B' },
-    "ALVEAR(M)":   { pos: 0, av: 1, idAlto: 'B_AVE_A', idBajo: 'B_AVE_B' },
-    "SARMIENTO":   { pos: 0, av: 1, idAlto: 'B_SAR_A', idBajo: 'B_SAR_B' },
-    "PERU":        { pos: 0, av: 1, idAlto: 'B_PER_A', idBajo: 'B_PER_B' },
-    "ALEM":        { pos: 0, av: 1, idAlto: 'B_ALE_A', idBajo: 'B_ALE_B' },
-    "BELGRANO":    { pos: 0, av: 1, idAlto: 'B_BEL_A', idBajo: 'B_BEL_B' },
-    "AYACUCHO":    { pos: 0, av: 1, idAlto: 'B_AYA_A', idBajo: 'B_AYA_B' },
-    "GUIDO SPANO": { pos: 0, av: 1, idAlto: 'B_GSP_A', idBajo: 'B_GSP_B' },
-    "MAIPU":       { pos: 0, av: 1, idAlto: 'B_MAI_A', idBajo: 'B_MAI_B' },
-    "9 DE JULIO":  { pos: 0, av: 1, idAlto: 'B_9DJ_A', idBajo: 'B_9DJ_B' },
-    "ALVEAR":      { pos: 0, av: 1, idAlto: 'B_AAR_A', idBajo: 'B_AAR_B' },
-    "RIVADAVIA":   { pos: 0, av: 1, idAlto: 'B_RIV_A', idBajo: 'B_RIV_B' },
-    "MARABOTTO":   { pos: 0, av: 1, idAlto: 'B_MAR_A', idBajo: 'B_MAR_B' }
-};
+    
+    "ZUFRIATEGUI": { pos: 0, av: 1, idAlto: 'B_ZUF_A', idBajo: 'B_ZUF_B' , idSimbolo: 'pan_simbolo_ZUF'},
+    "LAPRIDA":     { pos: 0, av: 1, idAlto: 'B_LAP_A', idBajo: 'B_LAP_B' , idSimbolo: 'pan_simbolo_LAP'},
+    "ROCA":        { pos: 0, av: 1, idAlto: 'B_ROC_A', idBajo: 'B_ROC_B' , idSimbolo: 'pan_simbolo_ROC'},
+    "SAN MARTIN":  { pos: 0, av: 1, idAlto: 'B_SMA_A', idBajo: 'B_SMA_B' , idSimbolo: 'pan_simbolo_SMA'},
+
+    "H.YRIGOYEN":  { pos: 0, av: 1, idAlto: 'B_HYR_A', idBajo: 'B_HYR_B' , idSimbolo: 'pan_simbolo_HYR'},
+    "MALAVER":     { pos: 0, av: 1, idAlto: 'B_MAL_A', idBajo: 'B_MAL_B' , idSimbolo: 'pan_simbolo_MAL'},
+    "VILLATE":     { pos: 0, av: 1, idAlto: 'B_VIL_A', idBajo: 'B_VIL_B' , idSimbolo: 'pan_simbolo_VIL'},
+    "CORRIENTES":  { pos: 0, av: 1, idAlto: 'B_COR_A', idBajo: 'B_COR_B' , idSimbolo: 'pan_simbolo_COR'},
+    "ROMA":        { pos: 0, av: 1, idAlto: 'B_ROM_A', idBajo: 'B_ROM_B' , idSimbolo: 'pan_simbolo_ROM'},
+    "DIAZ VELEZ":  { pos: 0, av: 1, idAlto: 'B_DVE_A', idBajo: 'B_DVE_B' , idSimbolo: 'pan_simbolo_DVE'},
+    "PACHECO":     { pos: 0, av: 1, idAlto: 'B_PAC_A', idBajo: 'B_PAC_B' , idSimbolo: 'pan_simbolo_PAC'},
+    "ALVEAR(M)":   { pos: 0, av: 1, idAlto: 'B_AVE_A', idBajo: 'B_AVE_B' , idSimbolo: 'pan_simbolo_AVE'},
+    "SARMIENTO":   { pos: 0, av: 1, idAlto: 'B_SAR_A', idBajo: 'B_SAR_B' , idSimbolo: 'pan_simbolo_SAR'},
+    "PERU":        { pos: 0, av: 1, idAlto: 'B_PER_A', idBajo: 'B_PER_B' , idSimbolo: 'pan_simbolo_PER'},
+    "ALEM":        { pos: 0, av: 1, idAlto: 'B_ALE_A', idBajo: 'B_ALE_B' , idSimbolo: 'pan_simbolo_ALE'},
+    "BELGRANO":    { pos: 0, av: 1, idAlto: 'B_BEL_A', idBajo: 'B_BEL_B' , idSimbolo: 'pan_simbolo_BEL'},
+    "PAROISSIEN":  { pos: 0, av: 1, idAlto: 'B_IEN_A', idBajo: 'B_IEN_B' , idSimbolo: 'pan_simbolo_IEN' },
+    "DEHEZA":      { pos: 0, av: 1, idAlto: 'B_EZA_A', idBajo: 'B_EZA_B' , idSimbolo: 'pan_simbolo_EZA' },
 
 
+    "RAMALLO":     { pos: 0, av: 1, idAlto: 'B_RAM_A', idBajo: 'B_RAM_B', idSimbolo: 'pan_simbolo_RAM' },
+    "AYACUCHO":    { pos: 0, av: 1, idAlto: 'B_AYA_A', idBajo: 'B_AYA_B', idSimbolo: 'pan_simbolo_AYA' },
+    "GUIDO SPANO": { pos: 0, av: 1, idAlto: 'B_GSP_A', idBajo: 'B_GSP_B', idSimbolo: 'pan_simbolo_GSP' },
+    "SARANDI":     { pos: 0, av: 1, idAlto: 'B_SAR_A', idBajo: 'B_SAR_B', idSimbolo: 'pan_simbolo_SAR' },
+    "P.ROCA":      { pos: 0, av: 1, idAlto: 'B_RCA_A', idBajo: 'B_RCA_B', idSimbolo: 'pan_simbolo_RCA' },
+    "URUGUAY":     { pos: 0, av: 1, idAlto: 'B_URU_A', idBajo: 'B_URU_B', idSimbolo: 'pan_simbolo_URU' },
+    "ENTRE RIOS":  { pos: 0, av: 1, idAlto: 'B_ERS_A', idBajo: 'B_ERS_B', idSimbolo: 'pan_simbolo_ERS' },
+    "GARIBALDI":   { pos: 0, av: 1, idAlto: 'B_LDI_A', idBajo: 'B_LDI_B', idSimbolo: 'pan_simbolo_LDI' },
+    "MAIPU":       { pos: 0, av: 1, idAlto: 'B_MAI_A', idBajo: 'B_MAI_B' , idSimbolo: 'pan_simbolo_MAI'},
+    "9 DE JULIO":  { pos: 0, av: 1, idAlto: 'B_9DJ_A', idBajo: 'B_9DJ_B' , idSimbolo: 'pan_simbolo_9DJ'},
+    "ALVEAR":      { pos: 0, av: 1, idAlto: 'B_AAR_A', idBajo: 'B_AAR_B' , idSimbolo: 'pan_simbolo_AAR'},
+    "RIVADAVIA":   { pos: 0, av: 1, idAlto: 'B_RIV_A', idBajo: 'B_RIV_B' , idSimbolo: 'pan_simbolo_RIV'},
+    "MARABOTTO":   { pos: 0, av: 1, idAlto: 'B_MAR_A', idBajo: 'B_MAR_B' , idSimbolo: 'pan_simbolo_MAR'}
+ };
 
+    function svgBarraYAmarilla(colorHex) {
+        var c = colorHex || "#FFFF00";
+        return (
+            '<svg viewBox="0 0 60 410" xmlns="http://www.w3.org/2000/svg">' +
+                '<polygon points="30,22 13,6 20,0 30,10 40,0 47,6" fill="' + c + '"/>' +
+                '<rect x="26.5" y="14" width="7" height="382" fill="' + c + '"/>' +
+                '<polygon points="30,388 13,404 20,410 30,400 40,410 47,404" fill="' + c + '"/>' +
+            '</svg>'
+        );
+    }
 
+    function renderizarSimbolosPAN(nombrePanObjetivo) {
+        var lista = nombrePanObjetivo ? [nombrePanObjetivo] : Object.keys(panesGeneral);
+        lista.forEach(function(nombrePan) {
+            var p = panesGeneral[nombrePan];
+            if (!p || !p.idSimbolo) return;
+            var elSim = document.getElementById(p.idSimbolo);
+            if (elSim) {
+                var avNum = Number(p.av);
+                var colorSvg = "#FFFF00";
+                if (avNum === 0) colorSvg = "#FF0000";
+                else if (avNum === 2) colorSvg = "#00FF00";
+                else if (avNum === 3) colorSvg = "#808080";
+                else if (avNum === 4) colorSvg = "#FFFFFF";
+
+                elSim.style.display = 'block';
+                elSim.style.visibility = 'visible';
+                elSim.style.opacity = '1';
+                elSim.style.pointerEvents = 'auto';
+                elSim.style.cursor = 'pointer';
+                if (elSim.dataset.panColor !== colorSvg || !elSim.innerHTML.trim()) {
+                    elSim.innerHTML = svgBarraYAmarilla(colorSvg);
+                    elSim.dataset.panColor = colorSvg;
+                }
+            }
+        });
+    }
+
+    function comandarPAN(nombrePan, nuevoEstadoForzado) {
+        var p = panesGeneral[nombrePan];
+        if (!p) return;
+        var nuevoEstado = (nuevoEstadoForzado !== undefined) ? Number(nuevoEstadoForzado) : (Number(p.pos) === 0 ? 1 : 0);
+        p.pos = nuevoEstado;
+        p.av = 1;
+        actualizarPAN(nombrePan);
+
+        var actualizacion = {};
+        actualizacion['cabinas/victoria/panes/' + nombrePan + '/ESTADO'] = nuevoEstado;
+        actualizacion['cabinas/victoria/panes/' + nombrePan + '/AV'] = 1;
+        db.ref().update(actualizacion);
+    }
+
+    function conectarControlesPAN() {
+        var mapaControles = [
+            { nombre: "H.YRIGOYEN", ids: ["pan_simbolo_HYN", "B_HYN_A", "B_HYN_B"] },
+            { nombre: "SAN MARTIN", ids: ["pan_simbolo_SMA", "B_SMA_A", "B_SMA_B"] },
+            { nombre: "MALAVER", ids: ["pan_simbolo_MAL", "B_MAL_A", "B_SMA_B"] },
+            { nombre: "VILLATE", ids: ["pan_simbolo_VIL", "B_VIL_A", "B_VIL_B"] },
+            { nombre: "CORRIENTES", ids: ["pan_simbolo_COR", "B_COR_A", "B_COR_B"] },
+            { nombre: "ROMA", ids: ["pan_simbolo_ROM", "B_ROM_A", "B_ROM_B"] },
+            { nombre: "ROCA", ids: ["pan_simbolo_ROC", "B_ROC_A", "B_ROC_B"] },
+            { nombre: "RAMALLO", ids: ["pan_simbolo_RAM", "B_RAM_A", "B_RAM_B"] },
+            { nombre: "AYACUCHO", ids: ["pan_simbolo_AYA", "B_AYA_A", "B_AYA_B"] },
+            { nombre: "GUIDO SPANO", ids: ["pan_simbolo_GSP", "B_GSP_A", "B_GSP_B"] },
+            { nombre: "SARANDI", ids: ["pan_simbolo_SAR", "B_SAR_A", "B_SAR_B"] },
+            { nombre: "ROCA", ids: ["pan_simbolo_RCA", "B_RCA_A", "B_RCA_B"] },
+            { nombre: "URUGUAY", ids: ["pan_simbolo_URU", "B_URU_A", "B_URU_B"] },
+            { nombre: "ENTRE RIOS", ids: ["pan_simbolo_ERS", "B_ERS_A", "B_ERS_B"] },
+            { nombre: "GARIBALDI", ids: ["pan_simbolo_LDI", "B_ERS_A", "B_LDI_B"] }
+        ];
+        mapaControles.forEach(function(item) {
+            item.ids.forEach(function(idEl) {
+                var el = document.getElementById(idEl);
+                if (el && !el.dataset.panBound) {
+                    el.dataset.panBound = "1";
+                    el.style.cursor = "pointer";
+                    el.addEventListener("click", function(ev) {
+                        ev.stopPropagation();
+                        comandarPAN(item.nombre);
+                    });
+                }
+            });
+        });
+    }
+
+    function actualizarPAN(nombrePan) {
+        var p = panesGeneral[nombrePan];
+        if (!p) return;
+        renderizarSimbolosPAN(nombrePan);
+
+        var elAlto = document.getElementById(p.idAlto);
+        var elBajo = document.getElementById(p.idBajo);
+        if (elAlto && elBajo) {
+            elAlto.className = "ind-alto";
+            elBajo.className = "ind-bajo";
+            elAlto.style.display = "";
+            elAlto.style.visibility = "visible";
+            elBajo.style.display = "";
+            elBajo.style.visibility = "visible";
+
+            var avNum = Number(p.av);
+
+            if (avNum === 3) {
+                return;
+            }
+
+            var mostrarLuz = (avNum === 0) ? tic : true;
+            if (mostrarLuz) {
+                if (Number(p.pos) === 0) elAlto.classList.add("pan-amarillo-on");
+                else if (Number(p.pos) === 1) elBajo.classList.add("pan-rojo-on");
+            }
+        }
+    }
     // ESCUCHA GENERAL DESDE LA RAÍZ 'CABINAS' - ÚNICA ESCUCHA GLOBAL SANEADA
     db.ref('cabinas').on('value', function(snapshot) {
         var cabinas = snapshot.val();
