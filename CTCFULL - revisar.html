@@ -180,7 +180,7 @@ transform: rotate(-270deg);
     .cd-via-panelSI { position: absolute; top: 1055px; left: 15925px; background-color: #DE2C14; border: 1px solid #777; width: 140px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelAC { position: absolute; top: 1077px; left: 15350px; background-color: #DE2C14; border: 1px solid #777; width: 120px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelVI { position: absolute; top: 1055px; left: 17510px; background-color: #20603D; border: 1px solid #777; width: 140px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
-    .cd-via-panelBC { position: absolute; top: 1077px; left: 16595px; background-color: #20603D; border: 1px solid #777; width: 120px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
+.cd-via-panelBC { position: absolute; top: 1077px; left: 16595px; background-color: #20603D; border: 1px solid #777; width: 120px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelVY { position: absolute; top: 1077px; left: 18715px;  background-color: #632D7A; border: 1px solid #777; width: 140px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelSF { position: absolute; top: 1055px; left: 19270px;  background-color: #632D7A; border: 1px solid #777; width: 140px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
     .cd-via-panelCA { position: absolute; top: 1077px; left: 19770px;  background-color: #632D7A; border: 1px solid #777; width: 140px; display: grid; grid-template-columns: 1fr 1fr; padding: 3px; z-index: 50; }
@@ -5959,11 +5959,16 @@ if(dataVic.itinerario_v_vic !== undefined) {
 
 
 
-    var traficoVic = dataVic.trafico || cabinas.trafico_victoria || dataVic;
-    var traficoBec = cabinas.trafico_beccar || dataVic;
+    var traficoVic = dataVic.trafico || dataVic.datos_trafico || cabinas.trafico_victoria || dataVic;
+    var traficoBec = dataVic.trafico_beccar || cabinas.trafico_beccar || dataVic;
 
-    procesarDatosTrafico(traficoBec, "BE");
+    procesarDatosTrafico(traficoBec, "BC");
     procesarDatosTrafico(traficoVic, "VI");
+
+    
+
+
+
 
     var datosPanesVic = dataVic.panes || {};
     Object.keys(datosPanesVic).forEach(function(nombrePan) {
